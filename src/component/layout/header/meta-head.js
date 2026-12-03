@@ -12,6 +12,7 @@ function MetaHead({ title, description,slug,image}) {
         <meta name="keywords" content={`Streaming ${title} Sub Indo, Download Anime ${title} Sub Indo , Download ${title} Sub Indo BD / Bluray , ${title} Subtitle Indonesia Batch ,${title} Sub Indo Mp4 dan Mkv , ${title} Sub Indo 480p , 720p , 360p , 240p , Download ${title} Sub Indo di Google Drive`} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <link rel="canonical" href={`https://www.tutturunime.my.id/${slug}`} />
+        <meta name="google-adsense-account" content="ca-pub-1562044450662155" />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={`https://www.tutturunime.my.id/${slug}`} />
         <meta property="og:site_name" content="TutturuNime" />

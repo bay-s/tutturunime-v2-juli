@@ -43,7 +43,7 @@ export default function Document() {
   gtag('config', 'G-06PQQDD65L');
   `}
 </Script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6330491343267680"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1562044450662155"></script>
   </Head>
       <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TJPLS5Z"
