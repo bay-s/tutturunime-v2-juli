@@ -12,4 +12,4 @@ Host: https://www.tutturunime.my.id
 Sitemap: https://www.tutturunime.my.id/sitemap.xml
 Sitemap: https://www.tutturunime.my.id/server-sitemap-index.xml
 
-goridar374@jucatyo.com
+
