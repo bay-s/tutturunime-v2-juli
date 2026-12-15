@@ -11,7 +11,7 @@ const Iklan = () => {
   <ul className="flex items-center p-2 ">
   <li>
   <p className="text-xs dark:text-gray-400 text-gray-200">Email : tutturunimee@gmail.com</p>  
-  </li>  
+  </li>   
   </ul>
   </article>
     );
