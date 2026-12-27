@@ -15,11 +15,6 @@ export default function MyScript() {
           src="https://biodegradable-tune.com/djmfF/z.deGaNFvGZgGlUE/leqmD9yuIZkUHl/k/PUTxYe2_MSjzEUzANqzWIjtcNZj_YayaMQTdMD3/MFyxZismabWd1QpUdZD/0/xD"
            
         />
-{/* <!-- Yandex Autoplacement 20750804 --> */}
-<Script src="https://yandex.ru/ads/system/context.js"
-          async/>
- <Script src="https://yandex.ru/ads/system/ap-loader.js"
-          async/>
 {/* SOCIAL BAR ADS */}
 {/* <Script async src="https://variationconfused.com/d9/53/db/d953db47be8a799e8cbe343110f99daf.js"></Script> */}
 {/* SOCIAL BAR ADS */}
